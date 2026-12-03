@@ -1,41 +1,21 @@
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" height="28px"> Cliff Yang (杨清禾)
+# Cliff Yang (杨清禾 / 楊清禾)
 
-Previously: Tencent Product, SF Express Operations
+Co-Founder at [Deepractice](https://deepractice.ai). Previously at Tencent, SF Express and Fubon Financial.
 
-Research: ACM WWW 2026 - *PromptX: A Cognitive Agent Platform with Long-term Memory*
-
-📍 Taiwan • 📧 yangqinghe@deepractice.ai • 🔗 [deepractice.ai](https://deepractice.ai)
-
----
+Based in Taiwan. Reach me at yangqinghe@deepractice.ai.
 
 ## Projects
 
-**[UIX](https://github.com/Deepractice/UIX)** — The first production-ready AI-to-UI protocol. While Google's A2UI and Anthropic's MCP Apps are still in design, UIX ships today, bridging AI reasoning to human perception with streaming-first architecture.
+[PromptX](https://github.com/Deepractice/PromptX) is a cognitive agent platform with long-term memory. The paper appeared in the WWW '26 Companion proceedings, and there is an [interactive version](https://research.deepractice.ai/promptx-paper) online.
 
-**[deepractice.ai](https://deepractice.ai)** — Multi-region architecture serving China and international users from one codebase. Features 3D WebGL animations, AI-powered chat, and edge-optimized deployment across Cloudflare + Aliyun.
+[AgentX](https://github.com/Deepractice/AgentX) is an agent framework and runtime. [RoleX](https://github.com/Deepractice/RoleX) gives agents a persistent identity and lets them grow through experience; PromptX and AgentX both build on it.
 
-**[research.deepractice.ai](https://research.deepractice.ai/promptx-paper)** — Interactive visualization of our ACM WWW 2026 paper on cognitive agent memory systems. Makes complex architecture concepts accessible through visual storytelling.
+[deepractice.ai](https://deepractice.ai) serves users in China and abroad from one codebase, deployed on Cloudflare and Aliyun.
 
----
+[UIX](https://github.com/Deepractice/UIX) (2025 to 2026) converted messages from several AI frameworks into one format for chat interfaces. In December 2025, while A2UI and MCP Apps were still drafts, I decided in [ADR-0002](https://github.com/Deepractice/UIX/blob/main/docs/adr/0002-defer-protocol-selection.md) not to compete with them and to treat them as future render targets instead. A2UI 1.0 shipped in November 2026, so I archived UIX. The [landing page](https://uix-c3n.pages.dev) is still up.
 
-## Research Focus
+## Community
 
-Cognitive Architecture • Long-term Memory Systems • AI-to-UI Protocol • Prompt Engineering
+扫码加我微信，拉你进社区交流群。
 
-My work focuses on evolving AI agents from stateless tools to cognitive partners with persistent memory, contextual reasoning, and natural interaction patterns.
-
----
-
-## Join Our Community
-
-欢迎加入我们的社区交流群，扫码添加微信联系我
-
-<img src="https://github.com/user-attachments/assets/51edb22c-904d-4be7-b09b-2a527f09b532" alt="WeChat QR Code" width="300" />
-
----
-
-<sub>
-AI Agent • Cognitive Architecture • Long-term Memory • Prompt Engineering • AI-to-UI Protocol<br>
-TypeScript • React • Next.js • Cloudflare<br>
-杨清禾 • 楊清禾 • Deepractice联合创始人
-</sub>
+<img src="https://github.com/user-attachments/assets/51edb22c-904d-4be7-b09b-2a527f09b532" alt="WeChat QR Code" width="240" />
