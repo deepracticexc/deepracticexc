@@ -18,4 +18,4 @@ Based in Taiwan. Reach me at yangqinghe.ai@gmail.com.
 
 扫码加我微信，拉你进社区交流群。
 
-<img src="https://github.com/user-attachments/assets/51edb22c-904d-4be7-b09b-2a527f09b532" alt="WeChat QR Code" width="240" />
+<img src="wechat-qr.png" alt="WeChat QR Code" width="240" />
