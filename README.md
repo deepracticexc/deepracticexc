@@ -16,6 +16,4 @@ Based in Taiwan. Reach me at yangqinghe.ai@gmail.com.
 
 ## Community
 
-扫码加我微信，拉你进社区交流群。
-
 <img src="wechat-qr.png" alt="WeChat QR Code" width="240" />
