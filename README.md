@@ -2,7 +2,7 @@
 
 Co-Founder at [Deepractice](https://deepractice.ai). Previously at Tencent, SF Express and Fubon Financial.
 
-Based in Taiwan. Reach me at yangqinghe.ai@gmail.com.
+Based in Taiwan. Reach me at yangqinghe.ai@gmail.com
 
 ## Projects
 
